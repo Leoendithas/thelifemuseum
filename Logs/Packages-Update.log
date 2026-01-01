@@ -1,0 +1,10 @@
+
+=== Fri Jun 27 17:42:55 2025
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were updated:
+  com.unity.ai.navigation from version 2.0.7 to 2.0.8
+  com.unity.render-pipelines.universal from version 17.0.4 to 17.1.0
+  com.unity.visualscripting from version 1.9.6 to 1.9.7
