@@ -1,7 +1,0 @@
-{
-  "name": "OOJUXR.XRSetup.Runtime",
-  "references": [
-    "Unity.XR.CoreUtils",
-    "Unity.XR.Interaction.Toolkit"
-  ]
-} 
