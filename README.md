@@ -1,29 +1,52 @@
-# MANUS AI X OOJU XR Hackathon - Unity Starter Project
+# The Life Museum
 
-![OOJU Logo](Assets/ooju-unity-plugin/Resources/ooju_logo.png)
+🎨 **A Reflective XR Experience** - *How would you live your life differently if you only had one year left to live?*
 
-## 🚀 Introduction
+![Hackathon Project](https://img.shields.io/badge/Hackathon-MANUS%20AI%20X%20OOJU%20XR-blue)
+![Unity](https://img.shields.io/badge/Unity-2022.3+-black)
+![XR](https://img.shields.io/badge/XR-Meta%20Quest-orange)
 
-This Unity project is a starter template provided for **MANUS AI X OOJU XR Hackathon** participants. Leverage OOJU's AI-native platform and integrated Unity plugin to develop XR applications quickly and easily.
+See a demo of The Life Museum at: https://www.linkedin.com/feed/update/urn:li:activity:7345960299025338368/
 
-### 🎯 Hackathon Information
+## 🚀 About This Project
+
+**The Life Museum** is an immersive XR experience born from a simple yet profound question: *How would you live your life differently if you only had one year left to live?*
+
+Created during the **MANUS AI X OOJU XR Hackathon** in just **5 hours** (including lunch!), this project serves as a reflective space where:
+- 🎓 **Youth** can pause and contemplate their life choices
+- 👴 **Elderly** can reminisce and celebrate the moments that shaped them
+
+Built by a two-person team (Lance Tan and Dan Teo) using Unity for the first time, this was an intense dive into XR development with AI assistance from OOJU's platform.
+
+### 🎯 Hackathon Context
 - **Event**: MANUS AI X OOJU XR Hackathon
 - **Theme**: Vibe-create Realities - AI meets Extended Reality
-- **Details**: [https://lu.ma/7ldj1sd1](https://lu.ma/7ldj1sd1)
+- **Duration**: 5 hours of whirlwind ideation, building, and coding
+- **Team**: Lance Tan & Dan Teo
+- **Tech Stack**: Unity, OOJU AI Plugin, Meta XR SDK
 
 ## ✨ Key Features
 
-### 🔧 OOJU Unity Plugin
-- **AI-Powered Interaction Generation**: Automatically generate Unity scripts from natural language
-- **Asset Management**: Cloud-based asset upload/download system
-- **Hand Gesture Controls**: Intuitive hand interactions for XR environments
-- **Scene Analysis**: AI-powered automatic scene analysis and interaction suggestions
-- **GLB/GLTF Support**: 3D model import through GLTFast
+### 🎭 Interactive Media Gallery
+- **Personal Photo/Video Display**: Curated collection of life moments displayed on interactive planes
+- **Audio-Visual Triggers**: Click on exhibits to play associated audio and video memories
+- **Immersive Environment**: Surveillance room aesthetic creating an intimate, reflective atmosphere
+- **Hand Gesture Navigation**: Natural XR interactions for exploring the museum space
 
-### 🥽 XR Support
-- **Meta Quest Support**: Meta XR SDK integration
-- **Oculus Integration**: Pre-configured OculusProjectConfig
-- **XR Interaction Toolkit**: Built-in Unity XR interaction system
+### 🧠 Reflective Experience Design
+- **Life Contemplation**: Prompts users to consider their life choices and priorities
+- **Multi-Generational Appeal**: Designed for both youth reflection and elderly reminiscence
+- **Emotional Resonance**: Uses real-life content to create authentic emotional connections
+
+### 🚀 Built with AI Assistance
+- **OOJU AI Integration**: Leveraged AI for rapid prototyping and interaction generation
+- **5-Hour Development**: Complete XR experience built in record time using AI tools
+- **First-Time Unity**: Created by developers new to Unity, demonstrating AI's power in XR development
+
+### 📸 Content & Media
+- **Placeholder Content**: Uses publicly available photos and videos of Singapore Prime Minister Lawrence Wong to demonstrate the gallery concept
+- **Audio Integration**: Includes voice recordings and ambient sounds for immersive experience
+- **Future Vision**: Designed to integrate personal social media content (Facebook/Instagram APIs) for personalized life museums
 
 ## 🛠 Installation & Setup
 
@@ -36,8 +59,8 @@ This Unity project is a starter template provided for **MANUS AI X OOJU XR Hacka
 ### Getting Started
 1. **Clone Project**
    ```bash
-   git clone https://github.com/Unewverse/xr-ai-hackathon.git
-   cd XRxAI_Hackathon
+   git clone https://github.com/Leoendithas/thelifemuseum.git
+   cd thelifemuseum
    ```
 
 2. **Open Project in Unity**
@@ -60,10 +83,12 @@ This Unity project is a starter template provided for **MANUS AI X OOJU XR Hacka
 2. Navigate between Asset and Interaction tabs
 3. Login with OOJU account (credentials will be provided at hackathon)
 
+### Main Scene
+- `Assets/surveillance-room/1.unity` - The Life Museum: Interactive gallery with photo/video exhibits
+
 ### Sample Scenes
-- `Assets/Scenes/SampleScene.unity` - Basic XR scene
-- `Assets/Scenes/Test__001.unity` - Interaction test scene
-- `Assets/Scenes/Test__002.unity` - Advanced features demo
+- `Assets/Scenes/MR_SampleScene.unity` - Mixed Reality sample scene
+- `Assets/Scenes/VR_SampleScene.unity` - Virtual Reality sample scene
 
 ### AI-Powered Interaction Generation
 1. **Scene Analysis**
@@ -138,6 +163,12 @@ OOJU provides intuitive hand gesture controls that make objects respond to your 
 - **Email**: support@ooju.world
 - **Website**: https://www.ooju.world/
 
+## 🙏 Acknowledgments
+
+A huge thank you to:
+- **Chochanmyei Oo, Juhyun Park, Jade Hyun Park** and the **OOJU team** for organizing the amazing MANUS AI X OOJU XR Hackathon
+- **New friends**: Dan Teo (co-creator), Arthur Lee, Valent Tan, Sudeepta Sahu for the inspiring conversations
+- **Prime Minister Lawrence Wong** for the placeholder content that made our demo relatable (hope you enjoy the gallery!)
 
 ## 📝 License
 
@@ -145,6 +176,6 @@ This project is provided for educational and development purposes for hackathon 
 
 ---
 
-**Ready to reshape how we interact with digital worlds? 🌟**
+**Here's to more playful, meaningful experiments at the intersection of AI, XR, and human reflection. 👌**
 
-Create innovative experiences where AI meets XR! 
+*How would you live your life differently if you only had one year left to live?*
