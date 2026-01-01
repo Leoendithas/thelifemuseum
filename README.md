@@ -8,6 +8,11 @@
 
 See a demo of The Life Museum at: https://www.linkedin.com/feed/update/urn:li:activity:7345960299025338368/
 
+<img width="1918" height="901" alt="image" src="https://github.com/user-attachments/assets/4505fdf2-3aad-4c3b-a9ca-8f8e0986b8d1" />
+<img width="1912" height="898" alt="image" src="https://github.com/user-attachments/assets/25a3f9c1-3b88-43bf-a0e5-ee7196aeaa72" />
+
+
+
 ## 🚀 About This Project
 
 **The Life Museum** is an immersive XR experience born from a simple yet profound question: *How would you live your life differently if you only had one year left to live?*
